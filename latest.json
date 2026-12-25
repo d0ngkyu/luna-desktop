@@ -1,16 +1,16 @@
 {
- "version": "0.5.6",
- "size": 421667812,
- "sha256": "f0e48bc8ada79db7a6aed520d00ec8717e5f39f76fe32688709b269da323ee2e",
+ "version": "0.5.7",
+ "size": 421669574,
+ "sha256": "55caa183d52cda8d3b5d811ce12dc8ae0656402dc640ec6345aaca738baecc75",
  "parts": [
-  "files/0.5.6/luna-00",
-  "files/0.5.6/luna-01",
-  "files/0.5.6/luna-02",
-  "files/0.5.6/luna-03",
-  "files/0.5.6/luna-04",
-  "files/0.5.6/luna-05",
-  "files/0.5.6/luna-06",
-  "files/0.5.6/luna-07",
-  "files/0.5.6/luna-08"
+  "files/0.5.7/luna-00",
+  "files/0.5.7/luna-01",
+  "files/0.5.7/luna-02",
+  "files/0.5.7/luna-03",
+  "files/0.5.7/luna-04",
+  "files/0.5.7/luna-05",
+  "files/0.5.7/luna-06",
+  "files/0.5.7/luna-07",
+  "files/0.5.7/luna-08"
  ]
 }
